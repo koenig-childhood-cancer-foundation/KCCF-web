@@ -10,14 +10,16 @@ Organization instructions. If this file and the Rules & Folder Map ever
 differ, the Rules & Folder Map wins.
 
 ## Website rules
-- Goal: more donations, aid applications, volunteer sign-ups and Crazy Socks
-  sponsorships. Every suggestion says which goal it helps and how we will
-  measure it (Rules Map: rule 25, "Website, ads and public text goals").
-- Most important pages: /donate, /aid, /volunteer, /crazy-socks. After every
-  change, check these first, on computer and phone.
+- Goal, in Rena's priority order: 1) donations, 2) people starting their own
+  fundraiser, 3) Crazy Socks gift bag sponsorships, 4) aid applications,
+  5) volunteer sign-ups. Every suggestion says which goal it helps and how we
+  will measure it (Rules Map: rule 25, "Website, ads and public text goals").
+- Most important pages, in the same order: /donate, /get-involved#fundraisers,
+  /crazy-socks, /aid, /volunteer. After every change, check these first, on
+  computer and phone.
 - Measure: every Donate link in a blast or social post carries a utm tag
-  (pattern in the Blast & Social Media Guide, section 4), so we can see which
-  blast or post brought the gift.
+  (pattern in the Blast & Social Media Guide, section 4), so Google Analytics
+  shows how many visits each blast or post brought to the Donate page.
 - Facts only from "KCCF Current Facts – MASTER". A new or changed fact goes
   into MASTER first (Rules Map: "Facts come only from KCCF Current Facts –
   MASTER").
