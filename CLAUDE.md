@@ -10,6 +10,16 @@ Organization instructions. If this file and the Rules & Folder Map ever
 differ, the Rules & Folder Map wins.
 
 ## Website rules
+- Goal, in Rena's priority order: 1) donations, 2) people starting their own
+  fundraiser, 3) Crazy Socks gift bag sponsorships, 4) aid applications,
+  5) volunteer sign-ups. Every suggestion says which goal it helps and how we
+  will measure it (Rules Map: rule 25, "Website, ads and public text goals").
+- Most important pages, in the same order: /donate, /get-involved#fundraisers,
+  /crazy-socks, /aid, /volunteer. After every change, check these first, on
+  computer and phone.
+- Measure: every Donate link in a blast or social post carries a utm tag
+  (pattern in the Blast & Social Media Guide, section 4), so Google Analytics
+  shows how many visits each blast or post brought to the Donate page.
 - Facts only from "KCCF Current Facts – MASTER". A new or changed fact goes
   into MASTER first (Rules Map: "Facts come only from KCCF Current Facts –
   MASTER").
@@ -27,3 +37,8 @@ differ, the Rules & Folder Map wins.
   https://claude.ai/artifact/7Xy2UnQ65pzJFdP546Eevh
   Keep it clean: move each finished item to its Change log in one line
   right away.
+
+## Blasts and social media posts
+- Follow the "KCCF Blast & Social Media Guide" (Google Drive › Shared drive ›
+  BLAST_SM_POSTS_26 › CLAUDE BLASTS › MASTER BLAST TEMPLATE_Guide):
+  https://docs.google.com/document/d/1RvKZcfgpSxok1Zc9-1PxOfk0gJ6K18c7WgYkpBruwcc/edit
