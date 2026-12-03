@@ -39,6 +39,6 @@ differ, the Rules & Folder Map wins.
   right away.
 
 ## Blasts and social media posts
-- Follow the "KCCF Blast & Social Media Guide" (Google Drive › Shared drive ›
-  BLAST_SM_POSTS_26 › CLAUDE BLASTS › MASTER BLAST TEMPLATE_Guide):
+- Follow the "KCCF Blast & Social Media Guide" (Google Drive › Shared drive
+  02_COMMUNICATION_MARKETING › BLAST_SM_POSTS_26 › BLAST_SM_TEMPLATES_GUIDE):
   https://docs.google.com/document/d/1RvKZcfgpSxok1Zc9-1PxOfk0gJ6K18c7WgYkpBruwcc/edit
