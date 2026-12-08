@@ -13,6 +13,8 @@ const customJestConfig = {
     '<rootDir>/node_modules/',
     '<rootDir>/.next/',
     '<rootDir>/out/',
+    // Playwright's accessibility scan, run with `npm run test:e2e`
+    '<rootDir>/e2e/',
   ],
   collectCoverageFrom: ['src/**/*.{ts,tsx}', '!src/**/*.d.ts'],
 }
