@@ -16,9 +16,9 @@ const documents = [
 ];
 
 const ratings = [
-  { name: 'Candid Platinum Seal of Transparency', href: 'https://www.guidestar.org/profile/84-4892279', src: '/candid seal of transparency.png', alt: 'Candid seal of transparency logo' },
+  { name: 'Candid Platinum Seal of Transparency', href: 'https://www.guidestar.org/profile/84-4892279', src: '/images/candid-seal-platinum-2026.svg', alt: 'Candid Platinum Seal of Transparency 2026' },
   { name: 'Charity Navigator 4-star rating', href: 'https://www.charitynavigator.org/ein/844892279', src: '/images/4star-ratingbadge-2026.svg', alt: 'Charity Navigator 4-Star Rating Badge 2026' },
-  { name: 'GreatNonprofits Top-Rated Nonprofit', href: 'https://greatnonprofits.org/org/koenig-childhood-cancer-foundation', src: '/images/2025-top-rated-awards-badge-embed.png', alt: 'GreatNonprofits Top-Rated Award 2025' },
+  { name: 'GreatNonprofits Top-Rated Nonprofit', href: 'https://greatnonprofits.org/org/koenig-childhood-cancer-foundation', src: '/images/2026-top-rated-awards-badge-embed.png', alt: 'GreatNonprofits Top-Rated Award 2026' },
 ];
 
 function SectionTitle({ title, subtitle }: { title: string; subtitle?: string }) {

@@ -294,8 +294,8 @@ export default function Footer() {
               >
                 <div className="h-14 flex items-center justify-center">
                   <Image
-                    src="/candid seal of transparency.png"
-                    alt="Candid seal of transparency logo"
+                    src="/images/candid-seal-platinum-2026.svg"
+                    alt="Candid Platinum Seal of Transparency 2026"
                     width={80}
                     height={80}
                     className="h-14 w-auto"
@@ -312,8 +312,8 @@ export default function Footer() {
               >
                 <div className="h-14 flex items-center justify-center">
                   <Image
-                    src="/images/2025-top-rated-awards-badge-embed.png"
-                    alt="GreatNonprofits Top-Rated Award 2025"
+                    src="/images/2026-top-rated-awards-badge-embed.png"
+                    alt="GreatNonprofits Top-Rated Award 2026"
                     width={110}
                     height={80}
                     className="h-14 w-auto"
