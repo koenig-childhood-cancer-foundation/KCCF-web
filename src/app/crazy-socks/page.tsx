@@ -312,7 +312,7 @@ export default function CrazySocks() {
           </ol>
           {/* Quick facts from KCCF Current Facts – MASTER (Crazy Socks row); no price on purpose */}
           <ul className="mt-12 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4 sm:gap-6 max-w-4xl mx-auto list-none">
-            {['Any group size', '1+ hours', 'In person or hybrid'].map((fact) => (
+            {['Any group size', '1+ hours', 'In person, hybrid or remote'].map((fact) => (
               <li key={fact} className="px-6 py-3 rounded-full border-2 border-[#DAB87E] text-[#5B3A10] dark:text-[#F1DDB0] font-semibold text-lg">
                 {fact}
               </li>
@@ -338,7 +338,7 @@ export default function CrazySocks() {
             </h2>
             <div className="w-14 h-1 bg-[#DAB87E] rounded-full mx-auto mb-6" aria-hidden="true" />
             <p className="text-sm md:text-base font-bold uppercase tracking-[0.14em] leading-loose text-[#8A6A2E] dark:text-[#DAB87E] max-w-4xl mx-auto">
-              Meta &middot; Bank of America &middot; Amazon &middot; Aflac &middot; Forvis Mazars &middot; Sumitomo Mitsui Bank &middot; UBS
+              Meta &middot; Bank of America &middot; Amazon &middot; Aflac &middot; Forvis Mazars &middot; Sumitomo Mitsui Bank &middot; UBS &middot; Grayscale
             </p>
             <p className="mt-7 italic text-gray-600 dark:text-gray-300">In their words:</p>
           </div>

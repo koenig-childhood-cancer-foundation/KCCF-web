@@ -58,7 +58,7 @@ export default function VideoEmbed({ src, title, source, thumbnail, className = 
         // eslint-disable-next-line @next/next/no-img-element
         <img
           src={id ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : thumbnail}
-          alt=""
+          alt={title}
           loading="lazy"
           className="absolute inset-0 w-full h-full object-cover"
         />

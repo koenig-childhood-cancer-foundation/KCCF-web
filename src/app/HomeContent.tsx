@@ -52,7 +52,7 @@ export default function HomeContent() {
             </h1>
 
             <p className="text-xl md:text-2xl mb-12 text-white max-w-3xl mx-auto lg:mx-0 drop-shadow-[0_2px_6px_rgba(0,0,0,0.4)] font-medium">
-              Life-saving financial and emotional support to children battling cancer and their families.
+              A childhood cancer charity giving life-saving financial and emotional support to children battling cancer and their families.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-6 justify-center lg:justify-start mb-16 lg:mt-[72px] lg:mb-0">
@@ -116,7 +116,7 @@ export default function HomeContent() {
                   Elana Koenig was diagnosed with cancer at age 7 and treated at Memorial Sloan Kettering Cancer Center. Over 18 months of treatment, she went through 9 cycles of chemotherapy and 15 surgeries, and spent 6 months in a full-body cast. She saw firsthand the financial and emotional struggles that families like hers face.
                 </p>
                 <p>
-                  In 2020, at age 11, Elana founded Koenig Childhood Cancer Foundation (KCCF) with the $900 in her piggy bank. Today she is a teen cancer survivor, singer, influencer, and student at Cornell University, and she has appeared three times on The Kelly Clarkson Show as its youngest Rad Human.
+                  In 2020, at age 11, Elana founded Koenig Childhood Cancer Foundation (KCCF) with the $900 in her piggy bank. Today she is a childhood cancer survivor, singer, influencer, and student at Cornell University, and she has appeared three times on The Kelly Clarkson Show as its youngest Rad Human.
                 </p>
                 <p className="text-[#F1DDB0] font-semibold">
                   "Every child deserves a fighting chance, and every family deserves support during their darkest hours."
@@ -248,7 +248,7 @@ export default function HomeContent() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-14">
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-violet-600 dark:text-white">
-              &ldquo;My child is alive because of KCCF&rdquo;
+              &ldquo;Daniz might not be with us today&rdquo;
             </h2>
             <div className="w-14 h-1 bg-[#DAB87E] rounded-full mx-auto" aria-hidden="true" />
           </div>

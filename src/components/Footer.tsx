@@ -292,13 +292,13 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="hover:opacity-80 transition-opacity flex flex-col items-center"
               >
-                <div className="h-14 flex items-center justify-center">
+                <div className="h-[72px] md:h-24 flex items-center justify-center">
                   <Image
                     src="/images/candid-seal-platinum-2026.svg"
                     alt="Candid Platinum Seal of Transparency 2026"
-                    width={80}
-                    height={80}
-                    className="h-14 w-auto"
+                    width={96}
+                    height={96}
+                    className="h-[72px] md:h-24 w-auto"
                   />
                 </div>
               </a>
@@ -310,13 +310,13 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="hover:opacity-80 transition-opacity flex flex-col items-center"
               >
-                <div className="h-14 flex items-center justify-center">
+                <div className="h-[72px] md:h-24 flex items-center justify-center">
                   <Image
                     src="/images/2026-top-rated-awards-badge-embed.png"
                     alt="GreatNonprofits Top-Rated Award 2026"
-                    width={110}
-                    height={80}
-                    className="h-14 w-auto"
+                    width={132}
+                    height={96}
+                    className="h-[72px] md:h-24 w-auto"
                   />
                 </div>
               </a>
@@ -328,13 +328,13 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="hover:opacity-80 transition-opacity flex flex-col items-center"
               >
-                <div className="h-14 flex items-center justify-center">
+                <div className="h-[72px] md:h-24 flex items-center justify-center">
                   <Image
                     src="/images/4star-ratingbadge-2026.svg"
                     alt="Charity Navigator 4-Star Rating Badge 2026"
-                    width={80}
-                    height={80}
-                    className="h-14 w-auto"
+                    width={96}
+                    height={96}
+                    className="h-[72px] md:h-24 w-auto"
                   />
                 </div>
               </a>

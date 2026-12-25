@@ -73,6 +73,16 @@ export default function DonationCard() {
   // Start the Zeffy form after the page's own photos have loaded, so the top photo
   // isn't slowed down by the form downloading at the same time
   const [pageLoaded, setPageLoaded] = useState(false)
+  // Year-end note: shown until midnight New York time on Dec 31, 2026 (05:00 UTC Jan 1)
+  const [showYearEnd, setShowYearEnd] = useState(false)
+  // If the Zeffy form is slow, offer other ways to give after a few seconds
+  const [slowForm, setSlowForm] = useState(false)
+
+  useEffect(() => {
+    setShowYearEnd(Date.now() < Date.UTC(2027, 0, 1, 5))
+    const t = window.setTimeout(() => setSlowForm(true), 8000)
+    return () => window.clearTimeout(t)
+  }, [])
 
   useEffect(() => {
     if (document.readyState === 'complete') {
@@ -89,10 +99,15 @@ export default function DonationCard() {
   return (
     <div className="w-full flex flex-col min-h-0 h-[calc(66vh-8rem)] md:h-[calc(85vh-6rem)] bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-xl">
       <div className="flex-shrink-0">
-        <div className="flex items-center justify-center p-6 border-b border-gray-200 dark:border-gray-700">
+        <div className={`flex flex-col items-center justify-center ${showYearEnd ? 'px-6 py-3' : 'p-6'} border-b border-gray-200 dark:border-gray-700`}>
           <h1 className="text-2xl font-bold text-center leading-tight text-violet-600 dark:text-saffron-400">
             Help Children Beat Cancer.
           </h1>
+          {showYearEnd && (
+            <p className="mt-1 text-center text-sm font-semibold text-violet-700 dark:text-saffron-300">
+              Give by December 31 for a 2026 tax receipt.
+            </p>
+          )}
         </div>
       </div>
 
@@ -103,6 +118,11 @@ export default function DonationCard() {
             <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-gray-500 dark:text-gray-400" aria-hidden="true">
               <div className="w-8 h-8 rounded-full border-4 border-[#DAB87E] border-t-violet-600 animate-spin" />
               <p className="text-sm">Loading the secure donation form&hellip;</p>
+              {slowForm && (
+                <p className="text-sm px-6 text-center">
+                  Taking a while? Use the PayPal or Venmo button below, or email join@thekccf.org.
+                </p>
+              )}
             </div>
             {pageLoaded && (
               <iframe
