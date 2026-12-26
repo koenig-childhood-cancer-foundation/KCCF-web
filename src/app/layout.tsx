@@ -45,7 +45,7 @@ const organizationJsonLd = {
   url: "https://thekccf.org",
   logo: "https://thekccf.org/android-chrome-512x512.png",
   description:
-    "KCCF provides life-saving financial and emotional support to children battling cancer and their families.",
+    "KCCF is a childhood cancer charity providing life-saving financial and emotional support to children battling cancer and their families.",
   slogan: "No child should fight cancer alone.",
   nonprofitStatus: "Nonprofit501c3",
   taxID: "84-4892279",

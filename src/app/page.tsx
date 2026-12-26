@@ -8,10 +8,11 @@ export const metadata: Metadata = {
       : 'https://thekccf.org',
   ),
   title:
-    "Helping Children Beat Cancer | Koenig Childhood Cancer Foundation",
+    "Childhood Cancer Charity | Koenig Childhood Cancer Foundation",
   description:
-    "KCCF \u2014 founded by cancer survivor Elana Koenig at age 11 \u2014 has helped 4,800+ families and delivered 135,000+ gift bags to children in the hospital.",
+    "Koenig Childhood Cancer Foundation is a childhood cancer charity founded by teen cancer survivor Elana Koenig at age 11. 4,800+ families helped and 135,000+ gift bags delivered.",
   keywords: [
+    'childhood cancer charity',
     'childhood cancer foundation',
     'family run charity',
     'fast growing charity',
@@ -26,9 +27,9 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title:
-      "Helping Children Beat Cancer | Koenig Childhood Cancer Foundation",
+      "Childhood Cancer Charity | Koenig Childhood Cancer Foundation",
     description:
-      "KCCF \u2014 founded by cancer survivor Elana Koenig at age 11 \u2014 has helped 4,800+ families and delivered 135,000+ gift bags to children in the hospital.",
+      "Koenig Childhood Cancer Foundation is a childhood cancer charity founded by teen cancer survivor Elana Koenig at age 11. 4,800+ families helped and 135,000+ gift bags delivered.",
     type: 'website',
     url: process.env.NEXT_PUBLIC_VERCEL_URL
       ? `https://${process.env.NEXT_PUBLIC_VERCEL_URL}`
@@ -45,9 +46,9 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title:
-      "Helping Children Beat Cancer | Koenig Childhood Cancer Foundation",
+      "Childhood Cancer Charity | Koenig Childhood Cancer Foundation",
     description:
-      "KCCF \u2014 founded by cancer survivor Elana Koenig at age 11 \u2014 has helped 4,800+ families and delivered 135,000+ gift bags to children in the hospital.",
+      "Koenig Childhood Cancer Foundation is a childhood cancer charity founded by teen cancer survivor Elana Koenig at age 11. 4,800+ families helped and 135,000+ gift bags delivered.",
     images: ['/og-image.jpg'],
   },
   robots: {
