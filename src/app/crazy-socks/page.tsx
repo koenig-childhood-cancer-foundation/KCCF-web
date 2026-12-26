@@ -338,7 +338,7 @@ export default function CrazySocks() {
             </h2>
             <div className="w-14 h-1 bg-[#DAB87E] rounded-full mx-auto mb-6" aria-hidden="true" />
             <p className="text-sm md:text-base font-bold uppercase tracking-[0.14em] leading-loose text-[#8A6A2E] dark:text-[#DAB87E] max-w-4xl mx-auto">
-              Meta &middot; Bank of America &middot; Amazon &middot; Aflac &middot; Forvis Mazars &middot; Sumitomo Mitsui Bank &middot; UBS &middot; Grayscale
+              Meta &middot; Bank of America &middot; Amazon &middot; Aflac &middot; Forvis Mazars &middot; Sumitomo Mitsui Bank &middot; UBS
             </p>
             <p className="mt-7 italic text-gray-600 dark:text-gray-300">In their words:</p>
           </div>
