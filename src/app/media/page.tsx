@@ -30,7 +30,7 @@ const videos = [
   },
   {
     title: 'Nasdaq Honors Elana and KCCF',
-    text: 'A childhood cancer survivor and founder at the closing bell in Times Square.',
+    text: 'A teen cancer survivor and founder at the closing bell in Times Square.',
     embed: 'https://www.youtube.com/embed/tiamL9EdPC0',
     link: { label: 'Watch on YouTube', href: 'https://www.youtube.com/watch?v=tiamL9EdPC0' },
   },

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title:
     "Childhood Cancer Charity | Koenig Childhood Cancer Foundation",
   description:
-    "Koenig Childhood Cancer Foundation is a childhood cancer charity founded by childhood cancer survivor Elana Koenig at age 11. 4,800+ families helped and 135,000+ gift bags delivered.",
+    "Koenig Childhood Cancer Foundation is a childhood cancer charity founded by teen cancer survivor Elana Koenig at age 11. 4,800+ families helped and 135,000+ gift bags delivered.",
   keywords: [
     'childhood cancer charity',
     'childhood cancer foundation',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title:
       "Childhood Cancer Charity | Koenig Childhood Cancer Foundation",
     description:
-      "Koenig Childhood Cancer Foundation is a childhood cancer charity founded by childhood cancer survivor Elana Koenig at age 11. 4,800+ families helped and 135,000+ gift bags delivered.",
+      "Koenig Childhood Cancer Foundation is a childhood cancer charity founded by teen cancer survivor Elana Koenig at age 11. 4,800+ families helped and 135,000+ gift bags delivered.",
     type: 'website',
     url: process.env.NEXT_PUBLIC_VERCEL_URL
       ? `https://${process.env.NEXT_PUBLIC_VERCEL_URL}`
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     title:
       "Childhood Cancer Charity | Koenig Childhood Cancer Foundation",
     description:
-      "Koenig Childhood Cancer Foundation is a childhood cancer charity founded by childhood cancer survivor Elana Koenig at age 11. 4,800+ families helped and 135,000+ gift bags delivered.",
+      "Koenig Childhood Cancer Foundation is a childhood cancer charity founded by teen cancer survivor Elana Koenig at age 11. 4,800+ families helped and 135,000+ gift bags delivered.",
     images: ['/og-image.jpg'],
   },
   robots: {

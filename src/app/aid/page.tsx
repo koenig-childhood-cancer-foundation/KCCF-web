@@ -78,7 +78,7 @@ export default function Aid() {
             <span className="font-semibold text-violet-600 dark:text-saffron-400">focus on what matters most: healing.</span>
           </p>
           <p className="mt-6 italic font-semibold text-[#8A6A2E] dark:text-[#DAB87E]">
-            &mdash; Elana, founder &amp; childhood cancer survivor
+            &mdash; Elana, founder &amp; teen cancer survivor
           </p>
           <div className="mt-10 inline-flex flex-col sm:flex-row items-center gap-3 sm:gap-5 bg-white dark:bg-gray-800 border border-[#DAB87E] rounded-[22px] shadow-md px-8 py-5">
             <span className="text-5xl font-extrabold text-violet-600 dark:text-saffron-400 leading-none">{IMPACT_STATS.HOME[0].value}</span>
