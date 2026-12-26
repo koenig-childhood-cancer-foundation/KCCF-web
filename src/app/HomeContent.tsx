@@ -164,7 +164,7 @@ export default function HomeContent() {
             </h2>
             <div className="w-14 h-1 bg-[#DAB87E] rounded-full mx-auto mb-6" aria-hidden="true" />
             <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-              As a childhood cancer charity, we help children and families facing cancer in three ways.
+              Three ways we help children and families facing cancer.
             </p>
           </div>
 

@@ -5,7 +5,6 @@ import Link from 'next/link';
 import FormButton from '@/components/FormButton';
 import { useFormModal } from '@/contexts/FormModalContext';
 import PreloadForms from '@/components/PreloadForms';
-import DonationButton from '@/components/DonationButton';
 
 // Elana's story and the team, combined from the Our Story and KCCF Family pages.
 // Facts and titles follow KCCF Current Facts – MASTER.
@@ -284,14 +283,9 @@ export default function AboutUs() {
           <p className="text-xl text-white/90 mb-10">
             Teen cancer survivor and founder, sharing how she turned pain into purpose. A keynote speaker for schools, companies, health events, galas and graduations.
           </p>
-          <div className="flex flex-col sm:flex-row gap-6 justify-center">
-            <DonationButton size="lg" className="py-4 px-10 text-lg">
-              Donate Now
-            </DonationButton>
-            <FormButton formType="book-elana" variant="orange" size="lg" className="py-4 px-10 text-lg">
-              Book Elana to Speak
-            </FormButton>
-          </div>
+          <FormButton formType="book-elana" variant="orange" size="lg" className="py-4 px-10 text-lg">
+            Book Elana to Speak
+          </FormButton>
         </div>
       </section>
     </div>
