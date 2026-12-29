@@ -18,7 +18,7 @@ export default function CallToAction() {
           90.6% of expenses go directly to programs
         </p>
         <p className="text-sm text-white/80 mt-2 mb-10">
-          (2025 Financial Review). 100% volunteer&#8209;run: no salaries.
+          (2025 Financial Review)
         </p>
 
         <div className="flex flex-col sm:flex-row gap-6 justify-center">

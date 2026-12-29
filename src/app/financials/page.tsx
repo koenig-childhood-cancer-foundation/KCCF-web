@@ -56,7 +56,7 @@ export default function Financials() {
               <div className="text-center sm:text-left">
                 <p className="text-xl font-bold text-[#2B2330] dark:text-white">of expenses go directly to programs</p>
                 <p className="text-sm italic text-[#8A6A2E] dark:text-[#DAB87E] mt-1">
-                  (2025 Financial Review). 100% volunteer&#8209;run: no salaries.
+                  (2025 Financial Review)
                 </p>
               </div>
             </div>
