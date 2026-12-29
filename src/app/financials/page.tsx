@@ -55,9 +55,6 @@ export default function Financials() {
               <span className="text-6xl font-extrabold text-violet-600 dark:text-saffron-400 leading-none">90.6%</span>
               <div className="text-center sm:text-left">
                 <p className="text-xl font-bold text-[#2B2330] dark:text-white">of expenses go directly to programs</p>
-                <p className="text-sm italic text-[#8A6A2E] dark:text-[#DAB87E] mt-1">
-                  (2025 Financial Review)
-                </p>
               </div>
             </div>
             <div className="mt-8 flex h-4 w-full overflow-hidden rounded-full" role="img" aria-label="2025 expenses: programs 90.6%, management and general 6.1%, fundraising 3.3%">
